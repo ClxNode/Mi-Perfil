@@ -9,12 +9,12 @@ const HIGHLIGHTS = [
   {
     icon: GraduationCap,
     title: 'Formación académica',
-    text: 'Estudiante de Ingeniería Informática en la UPCH, construyendo bases sólidas en algoritmos, estructuras de datos y desarrollo de software.',
+    text: 'Estudiante de 7mo ciclo de Ingeniería Informática en la Universidad Peruana Cayetano Heredia (UPCH), construyendo bases sólidas en algoritmos, estructuras de datos y desarrollo de software.',
   },
   {
     icon: Brain,
     title: 'Intereses principales',
-    text: 'Desarrollo de software, inteligencia artificial e ingeniería de datos — áreas donde busco crecer con proyectos reales.',
+    text: 'Desarrollo de software, inteligencia artificial, ingeniería de datos y tecnologías cloud — áreas donde busco crecer con proyectos reales.',
   },
   {
     icon: Database,
@@ -31,7 +31,7 @@ export function About() {
           <SectionHeading
             eyebrow="Sobre mí"
             title="Un poco más sobre mi perfil"
-            description="Estudiante de 5to ciclo de Ingeniería Informática, con interés en el desarrollo de software y todo lo relacionado con la tecnología."
+            description="Estudiante de 7mo ciclo de Ingeniería Informática en la Universidad Peruana Cayetano Heredia. Interesado en el desarrollo de software, inteligencia artificial, ingeniería de datos y tecnologías cloud. Me enfoco en fortalecer mis conocimientos mediante proyectos académicos, personales y participación en hackatones."
           />
         </Reveal>
 

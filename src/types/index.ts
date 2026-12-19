@@ -13,17 +13,17 @@ export interface Profile {
   email?: string
 }
 
-export type ProjectCategory = 'proyecto' | 'hackathon' | 'challenge'
+export type ProjectStatus = 'en-desarrollo'
 
 export interface Project {
   id: string
   name: string
   description: string
-  tech: string[]
-  features?: string[]
-  repoUrl?: string
-  liveUrl?: string
-  category: ProjectCategory
+  /** Etiquetas de categoría libres, p. ej. ['Data Science', 'Machine Learning']. */
+  categories: string[]
+  repoUrl: string
+  /** Solo se define cuando el estado fue indicado explícitamente. */
+  status?: ProjectStatus
   featured?: boolean
 }
 
