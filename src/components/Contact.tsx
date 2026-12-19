@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github, Linkedin } from 'lucide-react'
+import { ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react'
 import { profile } from '../data/profile'
 import { Reveal } from './ui/Reveal'
 
@@ -51,6 +51,25 @@ export function Contact() {
               <span className="inline-flex items-center gap-2 rounded-full border border-dashed border-border px-6 py-3 text-sm font-medium text-muted">
                 <Linkedin size={18} />
                 Agrega tu LinkedIn en src/data/profile.ts
+              </span>
+            )}
+
+            {profile.email ? (
+              <a
+                href={`mailto:${profile.email}`}
+                className="group inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold text-text transition-colors hover:border-accent hover:text-white"
+              >
+                <Mail size={18} />
+                Correo
+                <ArrowUpRight
+                  size={16}
+                  className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            ) : (
+              <span className="inline-flex items-center gap-2 rounded-full border border-dashed border-border px-6 py-3 text-sm font-medium text-muted">
+                <Mail size={18} />
+                Agrega tu correo en src/data/profile.ts
               </span>
             )}
           </div>

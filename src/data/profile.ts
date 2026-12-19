@@ -6,6 +6,6 @@ export const profile: Profile = {
   role: 'Estudiante de Ingeniería Informática · 7mo ciclo · UPCH',
   location: 'Lima, Perú',
   github: 'https://github.com/ClxNode',
-  // TODO: agrega tu URL de LinkedIn aquí (ver nota en src/types/index.ts)
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/juan-vidal-berrocal-ccapcha-ab525a29a/',
+  email: 'juanvidalb91@gmail.com',
 }

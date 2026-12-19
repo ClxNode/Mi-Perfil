@@ -4,12 +4,8 @@ export interface Profile {
   role: string
   location: string
   github: string
-  /**
-   * TODO: reemplaza con tu URL real de LinkedIn.
-   * No se encontró ningún enlace de LinkedIn en el proyecto original,
-   * así que este campo queda vacío a propósito en vez de inventar uno.
-   */
   linkedin: string
+  /** Opcional: si se define, el botón de contacto por correo se activa. */
   email?: string
 }
 
